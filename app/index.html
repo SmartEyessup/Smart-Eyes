@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Eyes Pro: talk to your camera</title>
+<meta name="description" content="Smart Eyes Pro is a voice-first AI camera assistant for blind and low-vision people on iPhone and Android. Ask out loud: it describes scenes, reads text, finds your things and guides you while walking.">
+<link rel="canonical" href="https://smarteyessup.github.io/Smart-Eyes/app/">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:title" content="Smart Eyes Pro: talk to your camera">
+<meta property="og:description" content="A voice-first AI camera assistant for blind and low-vision people. iPhone and Android.">
+<meta property="og:image" content="https://smarteyessup.github.io/Smart-Eyes/app/icon.png">
+<meta property="og:url" content="https://smarteyessup.github.io/Smart-Eyes/app/">
+<meta name="apple-itunes-app" content="app-id=6757217571">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Smart Eyes Pro","operatingSystem":"iOS, Android","applicationCategory":"AccessibilityApplication","description":"Voice-first AI camera assistant for blind and low-vision people.","offers":{"@type":"Offer","price":"9.99","priceCurrency":"USD"},"downloadUrl":["https://apps.apple.com/us/app/smart-eyes-pro/id6757217571","https://play.google.com/store/apps/details?id=com.mustafa.SmartEyes"]}
+</script>
+<style>
+:root{--bg:#fbfaf7;--fg:#16181d;--muted:#4a5060;--card:#ffffff;--line:#e3e1da;--accent:#0b5cd6;--accent-fg:#ffffff;--soft:#eef3fc}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1115;--fg:#f1f2f5;--muted:#b3b8c4;--card:#171a20;--line:#2a2f38;--accent:#5b9bff;--accent-fg:#0b0d10;--soft:#16202f}}
+:root[data-theme="dark"]{--bg:#0f1115;--fg:#f1f2f5;--muted:#b3b8c4;--card:#171a20;--line:#2a2f38;--accent:#5b9bff;--accent-fg:#0b0d10;--soft:#16202f}
+*{box-sizing:border-box}
+html{font-size:112.5%}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--accent-fg);padding:.6rem 1rem}
+.skip:focus{left:1rem;top:1rem;z-index:9}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header.top{display:flex;align-items:center;gap:.7rem;padding:1.1rem 0}
+header.top img{width:40px;height:40px;border-radius:10px}
+header.top b{font-size:1.1rem}
+.hero{padding:2.5rem 0 2rem}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.12;margin:0 0 1rem;letter-spacing:-.02em}
+.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:40rem;margin:0 0 1.6rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.85rem 1.3rem;border-radius:12px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-fg)}
+.btn.ghost{color:var(--accent)}
+.note{color:var(--muted);font-size:.95rem;margin-top:1rem}
+section{padding:2.2rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.6rem;margin:0 0 1rem;letter-spacing:-.01em}
+.convo{background:var(--soft);border-radius:16px;padding:1.2rem 1.4rem;max-width:40rem}
+.convo p{margin:.35rem 0}
+.convo .you{font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem}
+.card h3{margin:0 0 .4rem;font-size:1.1rem}
+.card p{margin:0;color:var(--muted)}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.price .card strong{display:block;font-size:1.5rem;color:var(--fg)}
+ul.plain{padding-left:1.2rem}
+ul.plain li{margin:.35rem 0}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+footer a{margin-right:1rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="wrap">
+<header class="top">
+  <img src="icon.png" alt="" width="40" height="40">
+  <b>Smart Eyes Pro</b>
+</header>
+
+<main id="main">
+<div class="hero">
+  <h1>Talk to your camera, like a friend standing next to you.</h1>
+  <p class="lead">Smart Eyes Pro is a voice-first AI assistant for blind and low-vision people. Point your phone, ask out loud, and keep asking follow-up questions. It describes what's around you, reads text, finds your things and guides you while you walk.</p>
+  <div class="btns">
+    <a class="btn primary" href="https://apps.apple.com/us/app/smart-eyes-pro/id6757217571">Download for iPhone</a>
+    <a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.mustafa.SmartEyes">Get it on Google Play</a>
+  </div>
+  <p class="note">Try Basic Mode free for 3 days. Built for VoiceOver and TalkBack.</p>
+</div>
+
+<section aria-labelledby="how">
+  <h2 id="how">A conversation, not a snapshot</h2>
+  <div class="convo">
+    <p><span class="you">You:</span> "What's on this shelf?"</p>
+    <p><span class="you">You:</span> "Which one is the tomato soup?"</p>
+    <p><span class="you">You:</span> "Read me the expiry date."</p>
+  </div>
+  <p>Each follow-up question uses what the app has already seen, so you don't have to start again.</p>
+</section>
+
+<section aria-labelledby="features">
+  <h2 id="features">What it does</h2>
+  <div class="grid">
+    <div class="card"><h3>Describes your surroundings</h3><p>Ask "What's in front of me?" or turn on Continuous Description for hands-free updates every few seconds.</p></div>
+    <div class="card"><h3>Reads text in full</h3><p>Letters, signs, labels, menus and documents. Read everything, or ask for a summary.</p></div>
+    <div class="card"><h3>Remembers your things and people</h3><p>Teach it your keys or medication and the people you know. Face data stays encrypted on your phone.</p></div>
+    <div class="card"><h3>Guides you while walking</h3><p>Advanced Mode gives spoken guidance, with LiDAR obstacle alerts on supported iPhones.</p></div>
+    <div class="card"><h3>Products and barcodes</h3><p>Identify products, scan barcodes and hear expiry dates.</p></div>
+    <div class="card"><h3>13 languages</h3><p>Including English and Arabic, with a full user guide built for screen readers.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="videos">
+  <h2 id="videos">See it in use</h2>
+  <ul class="plain">
+    <li><a href="https://youtu.be/YwGEqwMmNLk">Short demo (about 1 minute)</a></li>
+    <li><a href="https://youtu.be/oBM963TOUY8">A user reading a printed book with Advanced Mode</a></li>
+    <li><a href="https://youtu.be/eY7ojS46g-g">A partially sighted user walking outdoors with Advanced Mode</a></li>
+  </ul>
+</section>
+
+<section aria-labelledby="pricing">
+  <h2 id="pricing">Pricing</h2>
+  <p>New users can try Basic Mode free for 3 days. After that, choose a plan:</p>
+  <div class="price">
+    <div class="card"><h3>Monthly</h3><strong>$9.99</strong><p>per month</p></div>
+    <div class="card"><h3>Yearly</h3><strong>$69.99</strong><p>per year</p></div>
+    <div class="card"><h3>Lifetime</h3><strong>One payment</strong><p>no subscription</p></div>
+  </div>
+  <p class="note">Prices shown in US dollars; your store may show local prices.</p>
+</section>
+
+<section aria-labelledby="orgs">
+  <h2 id="orgs">For organisations and reviewers</h2>
+  <p>Blindness organisations, trainers, podcasters and reviewers can ask for free full-access codes to test the app. Email <a href="mailto:smarteyessup@gmail.com">smarteyessup@gmail.com</a>.</p>
+</section>
+</main>
+
+<footer>
+  <p><a href="../">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="mailto:smarteyessup@gmail.com">Contact</a></p>
+  <p>Smart Eyes Pro is an aid and does not replace a cane, guide dog or orientation and mobility training.</p>
+</footer>
+</div>
+</body>
+</html>
