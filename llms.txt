@@ -1,0 +1,30 @@
+# Smart Eyes Pro
+
+> Smart Eyes Pro is a voice-first AI camera assistant for blind and low-vision people on iPhone and Android, built for VoiceOver and TalkBack. Point the phone, ask out loud, and keep asking follow-up questions.
+
+## What it does
+
+- Describes surroundings, including continuous hands-free description
+- Reads letters, signs, labels, menus and documents, in full or as a summary
+- Finds and remembers objects, and identifies products and barcodes
+- Describes photos and videos: upload a video from the phone or paste a link, for example a YouTube link
+- Guides the user while walking in Advanced Mode
+- Needs an internet connection
+
+## Languages
+
+13 languages: English, Albanian, Arabic, Danish, Dutch, French, German, Italian, Norwegian Bokmål, Polish, Portuguese, Spanish and Swedish.
+
+## Pricing
+
+New users can try Basic Mode free for 3 days. After the trial, a subscription unlocks Advanced Mode: $9.99 per month, $69.99 per year, or $200 once for lifetime access. Prices are in US dollars; stores may show local prices.
+
+## Links
+
+- App page: https://smarteyessup.github.io/Smart-Eyes/app/
+- iPhone: https://apps.apple.com/us/app/smart-eyes-pro/id6757217571
+- Android: https://play.google.com/store/apps/details?id=com.mustafa.SmartEyes
+- Privacy policy: https://smarteyessup.github.io/Smart-Eyes/
+- Contact: smarteyessup@gmail.com
+
+Meta glasses support is in development and will be announced when it is ready for everyone.
